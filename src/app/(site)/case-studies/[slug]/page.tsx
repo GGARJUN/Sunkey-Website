@@ -115,7 +115,7 @@ export default async function CaseStudyPage({
                     style={{ background: 'linear-gradient(90deg,#f05030,#ec4040)' }}
                     aria-hidden="true"
                   />
-                  <div className="text-[0.88rem] font-bold tracking-tight text-dark">{spec}</div>
+                  <div className="text-[0.88rem] font-bold tracking-tight text-white">{spec}</div>
                 </div>
               </AnimateOnView>
             ))}
@@ -129,7 +129,7 @@ export default async function CaseStudyPage({
           <div className="grid lg:grid-cols-[1fr_360px] gap-16">
             <AnimateOnView>
               <div className="section-label">Project Detail</div>
-              <h2 className="text-[1.3rem] font-bold tracking-tight text-dark mb-6">
+              <h2 className="text-[1.3rem] font-bold tracking-tight text-white mb-6">
                 The engineering challenge
               </h2>
               <div className="prose max-w-none">
@@ -182,7 +182,7 @@ export default async function CaseStudyPage({
                   <span className="text-[0.62rem] font-bold tracking-[0.1em] uppercase text-brand-red">
                     {related.vertical}
                   </span>
-                  <span className="text-[0.82rem] font-semibold text-dark group-hover:text-white">
+                  <span className="text-[0.82rem] font-semibold text-white group-hover:text-accent">
                     {related.title}
                   </span>
                 </Link>

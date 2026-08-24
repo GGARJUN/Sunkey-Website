@@ -160,7 +160,7 @@ export default function IndustriesPage() {
               <div key={s.l} className={['flex flex-col items-center py-8 px-4 text-center',
                     i < 3 ? 'border-r border-border-card' : ''].join(' ')}>
                 <div className="font-black gradient-text mb-1" style={{ fontSize:'clamp(2rem,4vw,3rem)' }}>{s.v}</div>
-                <div className="text-[0.75rem] text-white/45">{s.l}</div>
+                <div className="text-[0.75rem] text-[#9299A6]">{s.l}</div>
               </div>
             ))}
           </div>

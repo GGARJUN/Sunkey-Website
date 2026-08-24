@@ -2,12 +2,13 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
-import { ArrowRight, Cpu, Code2, Wifi, Navigation, Zap, Settings, Factory, FlaskConical, Cable, Users, BookOpen } from 'lucide-react'
+import Image from 'next/image'
+import { ArrowRight, Cpu, Code2, Wifi, Navigation, Zap, Settings, Factory, FlaskConical, Cable, Users, BookOpen, TestTubes } from 'lucide-react'
 import { AnimateOnView } from '@/components/ui/AnimateOnView'
 import { DESIGN_SERVICES, MANUFACTURING_SERVICES, RESOURCE_SERVICES, type ServiceData } from '@/lib/data/services'
 
 const ICON_MAP: Record<string, React.ElementType> = {
-  Cpu, Code2, Wifi, Navigation, Zap, Settings, Factory, FlaskConical, Cable, Users, BookOpen,
+  Cpu, Code2, Wifi, Navigation, Zap, Settings, Factory, FlaskConical, Cable, Users, BookOpen, TestTubes,
 }
 
 const TABS = [
@@ -71,24 +72,47 @@ export function ServicesSection() {
 
 export function ServiceCard({ service }: { service: ServiceData }) {
   const Icon = ICON_MAP[service.icon] ?? Cpu
+
+  const imageMap: Record<string, string> = {
+    'pcb-design': '/images/work/groundlink-power-board.jpg',
+    'embedded-firmware': '/images/work/m66-iot-logger.jpg',
+    'iot-wireless': '/images/work/bg95-iot-logger.jpg',
+    'drone-uav-electronics': '/images/work/agri-drone-rtk-gps.jpg',
+    'high-speed-fpga-design': '/images/work/groundlink-lcd-driver.jpg',
+    'hardware-system-design': '/images/work/radar-dome-module.jpg',
+    'pcba-manufacturing': '/images/work/leaf-distribution-board.jpg',
+    'rapid-prototyping': '/images/work/obd-diagnostics-dongle.jpg',
+    'cable-harness-box-build': '/images/work/groundlink-power-board.jpg',
+    'contract-engineering': '/images/work/angels-share-monitor.jpg',
+    'skill-augmentation': '/images/work/gps-tracker-zed-f9p.jpg',
+    'system-integration': '/images/work/boiler-management.jpg',
+  }
+
   return (
-    <Link href={`/services/${service.slug}`} className="group card-v2 flex flex-col cursor-pointer h-full">
-      <div className="flex items-start justify-between mb-5">
-        <Icon size={28} className="text-accent" strokeWidth={1.6} aria-hidden="true"
-              style={{ transition:'transform 250ms var(--ease-apple)' }} />
-        <ArrowRight size={16} strokeWidth={2} className="text-accent flex-shrink-0 mt-0.5 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all"
-                    style={{ transitionDuration:'250ms' }} />
+    <Link href={`/services/${service.slug}`} className="group overflow-hidden rounded-[16px] border border-[#E3E5EA] bg-[#171A21] flex flex-col cursor-pointer h-full transition-all duration-300 hover:-translate-y-1 hover:border-accent hover:shadow-[0_12px_35px_rgba(255,90,31,0.14)]">
+      <div className="relative h-[150px] overflow-hidden">
+        <Image
+          src={imageMap[service.slug] ?? '/images/work/groundlink-power-board.jpg'}
+          alt=""
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          className="object-cover transition-transform duration-500 group-hover:scale-105"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#171A21] via-[#171A21]/10 to-transparent" />
+        <div className="absolute top-4 left-4 w-10 h-10 rounded-xl bg-black/45 border border-white/15 backdrop-blur-sm flex items-center justify-center">
+          <Icon size={21} className="text-accent" strokeWidth={1.7} aria-hidden="true" />
+        </div>
+        <ArrowRight size={16} strokeWidth={2} className="absolute top-4 right-4 text-white opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
       </div>
-      <div className="font-bold text-white mb-2 group-hover:text-accent"
-           style={{ fontSize:'0.98rem', letterSpacing:'-0.02em', transitionProperty:'color', transitionDuration:'250ms' }}>
-        {service.name}
-      </div>
-      <p className="text-[0.82rem] leading-[1.65] text-white/55 mb-5 flex-1">{service.shortDescription}</p>
-      <div className="flex flex-wrap gap-1.5 mt-auto">
-        {service.specs.slice(0,4).map((spec, si) => (
-          <span key={spec} className="card-tag group-hover:!bg-accent group-hover:!text-white"
-                style={{ transitionDelay:`${si*30}ms` }}>{spec}</span>
-        ))}
+
+      <div className="p-5 pt-3 flex flex-col flex-1">
+        <div className="font-bold text-white mb-2 group-hover:text-accent transition-colors duration-250" style={{ fontSize:'0.98rem', letterSpacing:'-0.02em' }}>
+          {service.name}
+        </div>
+        <p className="text-[0.82rem] leading-[1.65] text-white/58 mb-5 flex-1">{service.shortDescription}</p>
+        <div className="flex flex-wrap gap-1.5 mt-auto">
+          {service.specs.slice(0,4).map(spec => <span key={spec} className="card-tag group-hover:!bg-accent group-hover:!text-white">{spec}</span>)}
+        </div>
       </div>
     </Link>
   )

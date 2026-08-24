@@ -47,7 +47,7 @@ export function TechnologyPage({ tech }: TechnologyPageProps) {
         <div className="section-container">
           <AnimateOnView className="mb-10">
             <div className="section-label">Capabilities</div>
-            <h2 className="font-extrabold tracking-tightest leading-[1.1] text-white max-w-[480px]"
+            <h2 className="font-extrabold tracking-tightest leading-[1.1] heading-dark max-w-[480px]"
                 style={{ fontSize: 'clamp(1.8rem,3vw,2.6rem)' }}>
               What we deliver with <span className="gradient-text">{tech.name}.</span>
             </h2>
@@ -72,7 +72,7 @@ export function TechnologyPage({ tech }: TechnologyPageProps) {
           <div className="section-container">
             <AnimateOnView className="mb-8">
               <div className="section-label">Covered Under</div>
-              <h2 className="text-[1.2rem] font-bold tracking-tight text-white">Services that include {tech.name} work</h2>
+              <h2 className="text-[1.2rem] font-bold tracking-tight heading-dark">Services that include {tech.name} work</h2>
             </AnimateOnView>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {relatedServices.map((svc, i) => (
@@ -93,11 +93,11 @@ export function TechnologyPage({ tech }: TechnologyPageProps) {
       <section className="py-[80px] bg-white">
         <div className="section-container">
           <AnimateOnView className="max-w-[600px]">
-            <h2 className="font-extrabold tracking-tightest leading-[1.1] text-white mb-4"
+            <h2 className="font-extrabold tracking-tightest leading-[1.1] heading-dark mb-4"
                 style={{ fontSize: 'clamp(1.8rem,3vw,2.6rem)' }}>
               Working with <span className="gradient-text">{tech.name}?</span>
             </h2>
-            <p className="text-[0.92rem] leading-[1.72] text-white/45 mb-8">
+            <p className="text-[0.92rem] leading-[1.72] body-dark mb-8">
               Share your project requirement and we will scope a quote within 2 business days.
             </p>
             <div className="flex items-center gap-3 flex-wrap">

@@ -20,7 +20,7 @@ const CATEGORIES = [
 export default function ServicesPage() {
   return (
     <>
-      <section className="relative bg-bg pt-[160px] pb-[100px] overflow-hidden">
+      <section className="relative bg-bg pt-[125px] pb-[72px] overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1920&q=80&auto=format&fit=crop"
                  alt="" fill sizes="100vw" className="object-cover object-center"
@@ -32,7 +32,7 @@ export default function ServicesPage() {
           <AnimateOnView>
             <div className="section-label" style={{ color:'rgba(255,255,255,0.35)' }}>Services</div>
             <h1 className="font-black tracking-tightest leading-[1.08] text-white mb-5 max-w-[640px]"
-                style={{ fontSize:'clamp(2.8rem,5vw,4.2rem)' }}>
+                style={{ fontSize:'clamp(2.35rem,4.2vw,3.35rem)' }}>
               Every service your hardware<br /><span className="gradient-text">team needs, in one place.</span>
             </h1>
             <p className="text-[1rem] leading-[1.72] text-white/55 max-w-[500px]">
@@ -46,7 +46,7 @@ export default function ServicesPage() {
         <section key={cat.label} className={ci % 2 === 0 ? 'py-[80px] bg-white' : 'py-[80px]'}>
           <div className="section-container">
             <AnimateOnView className="mb-10">
-              <h2 className="font-bold tracking-tightest text-white" style={{ fontSize:'clamp(1.3rem,2.2vw,1.7rem)' }}>
+              <h2 className="font-bold tracking-tightest heading-dark" style={{ fontSize:'clamp(1.3rem,2.2vw,1.7rem)' }}>
                 {cat.label}
               </h2>
             </AnimateOnView>

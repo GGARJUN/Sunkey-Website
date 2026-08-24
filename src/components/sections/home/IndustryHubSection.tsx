@@ -20,8 +20,8 @@ const RIGHT_INDUSTRIES = [
 
 type Industry = typeof LEFT_INDUSTRIES[number] | typeof RIGHT_INDUSTRIES[number]
 
-const CARD_H  = 82
-const CARD_GAP = 16
+const CARD_H  = 112
+const CARD_GAP = 20
 
 export function IndustryHubSection() {
   const totalH = 3 * CARD_H + 2 * CARD_GAP
@@ -42,7 +42,7 @@ export function IndustryHubSection() {
 
         {/* Desktop hub */}
         <div className="hidden lg:grid items-center"
-             style={{ gridTemplateColumns: '1fr 52px 200px 52px 1fr' }}>
+             style={{ gridTemplateColumns: '1fr 72px 220px 72px 1fr' }}>
 
           <AnimateOnView delay={0.05} className="flex flex-col gap-4">
             {LEFT_INDUSTRIES.map(ind => <IndustryCard key={ind.slug} ind={ind} />)}
@@ -68,15 +68,15 @@ export function IndustryHubSection() {
 
               <div className="relative flex items-center justify-center">
                 <div className="absolute rounded-full border border-accent/15"
-                     style={{ width:180, height:180, animation:'sonar 3s ease-out infinite' }} />
+                     style={{ width:210, height:210, animation:'sonar 3s ease-out infinite' }} />
                 <div className="absolute rounded-full border border-accent/15"
-                     style={{ width:140, height:140, animation:'sonar 3s ease-out 1s infinite' }} />
+                     style={{ width:165, height:165, animation:'sonar 3s ease-out 1s infinite' }} />
                 <div className="absolute rounded-full border border-accent/2"
-                     style={{ width:105, height:105, animation:'sonar 3s ease-out 2s infinite' }} />
+                     style={{ width:125, height:125, animation:'sonar 3s ease-out 2s infinite' }} />
                 <Link href="/industries" aria-label="Explore all industries"
                       className="relative z-10 rounded-full overflow-hidden block"
-                      style={{ width:72, height:72, animation:'breathe 4s ease-in-out infinite' }}>
-                  <Image src="/images/favicon.png" alt="Sunkey" width={72} height={72} className="rounded-full" />
+                      style={{ width:96, height:96, animation:'breathe 4s ease-in-out infinite' }}>
+                  <Image src="/images/favicon.png" alt="Sunkey" width={96} height={96} className="rounded-full" />
                 </Link>
               </div>
 
@@ -128,8 +128,8 @@ export function IndustryHubSection() {
 function IndustryCard({ ind }: { ind: Industry }) {
   return (
     <Link href={`/industries/${ind.slug}`}
-          className="group flex items-center gap-3 cursor-pointer rounded-card border transition-all"
-          style={{ background:'var(--surface)', borderColor:'var(--border-card)', padding:'14px 16px',
+          className="group flex items-center gap-4 cursor-pointer rounded-card border transition-all"
+          style={{ background:'var(--surface)', borderColor:'var(--border-card)', padding:'15px 18px',
                    transitionDuration:'250ms', transitionTimingFunction:'var(--ease-apple)' }}
           onMouseEnter={e => {
             const el = e.currentTarget as HTMLElement
@@ -143,8 +143,8 @@ function IndustryCard({ ind }: { ind: Industry }) {
             el.style.boxShadow = 'none'
             el.style.transform = 'none'
           }}>
-      <div className="relative flex-shrink-0 rounded-lg overflow-hidden" style={{ width:52, height:52 }}>
-        <Image src={INDUSTRY_IMAGES[ind.slug]} alt={ind.name} fill sizes="52px" className="object-cover" />
+      <div className="relative flex-shrink-0 rounded-lg overflow-hidden" style={{ width:82, height:82 }}>
+        <Image src={INDUSTRY_IMAGES[ind.slug]} alt={ind.name} fill sizes="82px" className="object-cover" />
       </div>
       <div className="flex-1 min-w-0">
         <span className={[

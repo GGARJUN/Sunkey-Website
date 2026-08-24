@@ -44,7 +44,7 @@ export function IndustryDetailPage({ industry }: IndustryDetailPageProps) {
         <div className="section-container">
           <AnimateOnView className="mb-10">
             <div className="section-label">The Engineering Challenges</div>
-            <h2 className="font-extrabold tracking-tightest leading-[1.1] text-white max-w-[520px]"
+            <h2 className="font-extrabold tracking-tightest leading-[1.1] heading-dark max-w-[520px]"
                 style={{ fontSize: 'clamp(1.8rem,3vw,2.6rem)' }}>
               What makes {industry.name.toLowerCase()} electronics{' '}
               <span className="gradient-text">different.</span>
@@ -56,7 +56,7 @@ export function IndustryDetailPage({ industry }: IndustryDetailPageProps) {
                 <div className="card-v2 h-full">
                   <div className="w-7 h-[2px] mb-5 flex-shrink-0"
                        style={{ background: 'linear-gradient(90deg,#FF5A1F,#ec4040)' }} aria-hidden="true" />
-                  <div className="text-[0.95rem] font-bold tracking-tight text-white mb-3">{challenge.title}</div>
+                  <div className="text-[0.95rem] font-bold tracking-tight heading-dark mb-3">{challenge.title}</div>
                   <p className="text-[0.83rem] leading-[1.7] text-text-muted">{challenge.desc}</p>
                 </div>
               </AnimateOnView>
@@ -70,7 +70,7 @@ export function IndustryDetailPage({ industry }: IndustryDetailPageProps) {
         <div className="section-container">
           <AnimateOnView className="mb-10">
             <div className="section-label">How Sunkey Helps</div>
-            <h2 className="font-extrabold tracking-tightest leading-[1.1] text-white max-w-[520px]"
+            <h2 className="font-extrabold tracking-tightest leading-[1.1] heading-dark max-w-[520px]"
                 style={{ fontSize: 'clamp(1.8rem,3vw,2.6rem)' }}>
               What we bring to{' '}
               <span className="gradient-text">{industry.name.toLowerCase()} projects.</span>
@@ -80,7 +80,7 @@ export function IndustryDetailPage({ industry }: IndustryDetailPageProps) {
             {industry.howWeHelp.map((item, i) => (
               <AnimateOnView key={item.title} delay={i * 0.06}>
                 <div className="card-v2 grid lg:grid-cols-[240px_1fr] gap-6 items-start">
-                  <div className="text-[0.95rem] font-bold tracking-tight text-white">{item.title}</div>
+                  <div className="text-[0.95rem] font-bold tracking-tight heading-dark">{item.title}</div>
                   <p className="text-[0.87rem] leading-[1.72] text-text-muted">{item.desc}</p>
                 </div>
               </AnimateOnView>
@@ -95,7 +95,7 @@ export function IndustryDetailPage({ industry }: IndustryDetailPageProps) {
           <div className="section-container">
             <AnimateOnView className="mb-8">
               <div className="section-label">Services</div>
-              <h2 className="text-[1.2rem] font-bold tracking-tight text-white">
+              <h2 className="text-[1.2rem] font-bold tracking-tight heading-dark">
                 Services we apply to {industry.name.toLowerCase()} projects
               </h2>
             </AnimateOnView>
@@ -118,11 +118,11 @@ export function IndustryDetailPage({ industry }: IndustryDetailPageProps) {
       <section className="py-[80px] bg-bg">
         <div className="section-container">
           <AnimateOnView className="max-w-[600px]">
-            <h2 className="font-extrabold tracking-tightest leading-[1.1] text-white mb-4"
+            <h2 className="font-extrabold tracking-tightest leading-[1.1] heading-dark mb-4"
                 style={{ fontSize: 'clamp(1.8rem,3vw,2.6rem)' }}>
               Have a <span className="gradient-text">{industry.name.toLowerCase()}</span> project?
             </h2>
-            <p className="text-[0.92rem] leading-[1.72] text-white/45 mb-8">
+            <p className="text-[0.92rem] leading-[1.72] body-dark mb-8">
               Share the brief and we will provide a scoped quote within 2 business days.
             </p>
             <div className="flex items-center gap-3 flex-wrap">

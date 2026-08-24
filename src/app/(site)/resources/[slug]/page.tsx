@@ -186,7 +186,7 @@ export default async function BlogPostPage({
                   <div className="text-[0.68rem] font-bold tracking-[0.12em] uppercase text-muted mb-3">
                     Author
                   </div>
-                  <div className="text-[0.85rem] font-semibold text-dark">
+                  <div className="text-[0.85rem] font-semibold text-white">
                     {post.author ?? 'Sunkey Engineering Team'}
                   </div>
                   <div className="text-[0.78rem] text-muted mt-0.5">

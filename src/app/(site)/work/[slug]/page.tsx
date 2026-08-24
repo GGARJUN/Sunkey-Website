@@ -44,7 +44,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <div className="absolute bottom-0 left-0 right-0 section-container pb-10 z-10">
             <AnimateOnView>
               <div className="flex items-center gap-2 mb-5">
-                <Link href="/work" className="inline-flex items-center gap-1.5 text-[0.75rem] font-semibold text-white/40 hover:text-white/70 transition-colors cursor-pointer">
+                <Link href="/work" className="inline-flex items-center gap-1.5 text-[0.75rem] font-semibold text-[#5A6072] hover:text-[#0D0F14] transition-colors cursor-pointer">
                   <ArrowLeft size={12} strokeWidth={2} /> Our Work
                 </Link>
               </div>
@@ -65,7 +65,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <div className="grid lg:grid-cols-[1fr_340px] gap-14">
             <AnimateOnView>
               <div className="section-label">Project Overview</div>
-              <p className="text-[0.95rem] leading-[1.8] text-white/60 mb-8">{project.description}</p>
+              <p className="text-[0.95rem] leading-[1.8] body-dark mb-8">{project.description}</p>
               <div className="section-label mt-8">Technical Specifications</div>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-4 mb-8">
                 {project.specs.map(spec => (
@@ -93,7 +93,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 </p>
                 <Link href="/contact?type=requirement" className="btn-primary w-full justify-center">Share Your Requirement</Link>
                 <Link href="/contact?type=meeting"
-                      className="flex items-center justify-center gap-2 mt-3 text-[0.8rem] font-semibold text-white/40 hover:text-white/70 transition-colors cursor-pointer"
+                      className="flex items-center justify-center gap-2 mt-3 text-[0.8rem] font-semibold text-[#5A6072] hover:text-[#0D0F14] transition-colors cursor-pointer"
                       style={{ transitionDuration:'150ms' }}>
                   Book a Discovery Call
                 </Link>
@@ -108,7 +108,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <div className="section-container">
           <AnimateOnView className="mb-10">
             <div className="section-label">More Projects</div>
-            <h2 className="font-extrabold tracking-tightest leading-[1.1] text-white"
+            <h2 className="font-extrabold tracking-tightest leading-[1.1] heading-dark"
                 style={{ fontSize: 'clamp(1.8rem,3vw,2.4rem)' }}>
               You might also find these relevant.
             </h2>
@@ -156,23 +156,23 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             <div className="flex items-center justify-between gap-6 flex-wrap">
               {prev ? (
                 <Link href={`/work/${prev.slug}`}
-                      className="group flex items-center gap-3 text-white/50 hover:text-white transition-colors cursor-pointer"
+                      className="group flex items-center gap-3 text-[#5A6072] hover:text-accent transition-colors cursor-pointer"
                       style={{ transitionDuration:'150ms' }}>
                   <ArrowLeft size={16} strokeWidth={2} className="group-hover:-translate-x-1 transition-transform" style={{ transitionDuration:'200ms' }} />
                   <div>
-                    <div className="text-[0.65rem] font-bold tracking-[0.1em] uppercase text-white/30 mb-0.5">Previous</div>
-                    <div className="text-[0.88rem] font-semibold line-clamp-1 max-w-[280px]">{prev.title}</div>
+                    <div className="text-[0.65rem] font-bold tracking-[0.1em] uppercase text-[#9299A6] mb-0.5">Previous</div>
+                    <div className="text-[0.88rem] font-semibold text-[#0D0F14] line-clamp-1 max-w-[280px]">{prev.title}</div>
                   </div>
                 </Link>
               ) : <div />}
-              <Link href="/work" className="text-[0.8rem] font-semibold text-white/35 hover:text-white/60 transition-colors cursor-pointer">All Projects</Link>
+              <Link href="/work" className="text-[0.8rem] font-semibold text-[#9299A6] hover:text-[#0D0F14] transition-colors cursor-pointer">All Projects</Link>
               {next ? (
                 <Link href={`/work/${next.slug}`}
-                      className="group flex items-center gap-3 text-right text-white/50 hover:text-white transition-colors cursor-pointer"
+                      className="group flex items-center gap-3 text-right text-[#5A6072] hover:text-accent transition-colors cursor-pointer"
                       style={{ transitionDuration:'150ms' }}>
                   <div>
-                    <div className="text-[0.65rem] font-bold tracking-[0.1em] uppercase text-white/30 mb-0.5">Next</div>
-                    <div className="text-[0.88rem] font-semibold line-clamp-1 max-w-[280px]">{next.title}</div>
+                    <div className="text-[0.65rem] font-bold tracking-[0.1em] uppercase text-[#9299A6] mb-0.5">Next</div>
+                    <div className="text-[0.88rem] font-semibold text-[#0D0F14] line-clamp-1 max-w-[280px]">{next.title}</div>
                   </div>
                   <ArrowRight size={16} strokeWidth={2} className="group-hover:translate-x-1 transition-transform" style={{ transitionDuration:'200ms' }} />
                 </Link>

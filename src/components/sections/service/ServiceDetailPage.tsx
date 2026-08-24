@@ -15,7 +15,7 @@ export function ServiceDetailPage({ service }: ServiceDetailPageProps) {
   return (
     <>
       {/* Hero — with PCB stock photography */}
-      <section className="relative bg-bg pt-[160px] pb-[100px] overflow-hidden">
+      <section className="relative bg-bg pt-[125px] pb-[72px] overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src="https://images.unsplash.com/photo-1563770660941-20978e870e26?w=1920&q=80&auto=format&fit=crop"
@@ -38,7 +38,7 @@ export function ServiceDetailPage({ service }: ServiceDetailPageProps) {
               <span className="text-[0.75rem] font-semibold text-white/50">{service.name}</span>
             </div>
             <h1 className="font-black tracking-tightest leading-[1.08] text-white mb-5 max-w-[700px]"
-                style={{ fontSize:'clamp(1.9rem,3vw,2.6rem)' }}>
+                style={{ fontSize:'clamp(1.85rem,2.7vw,2.45rem)' }}>
               <span className="gradient-text">{service.name}</span>
               <br />{service.heroTagline}
             </h1>
@@ -56,7 +56,7 @@ export function ServiceDetailPage({ service }: ServiceDetailPageProps) {
         <div className="section-container">
           <AnimateOnView className="mb-10">
             <div className="section-label">Capabilities</div>
-            <h2 className="font-extrabold tracking-tightest leading-[1.1] text-white max-w-[500px]"
+            <h2 className="font-extrabold tracking-tightest leading-[1.1] heading-dark max-w-[500px]"
                 style={{ fontSize:'clamp(1.8rem,3vw,2.6rem)' }}>
               What we deliver on every engagement.
             </h2>
@@ -88,14 +88,14 @@ export function ServiceDetailPage({ service }: ServiceDetailPageProps) {
           <div className="grid lg:grid-cols-2 gap-14">
             <AnimateOnView>
               <div className="section-label">Tools & Platforms</div>
-              <h2 className="text-[1.2rem] font-bold tracking-tight text-white mb-5">What we work with</h2>
+              <h2 className="text-[1.2rem] font-bold tracking-tight heading-dark mb-5">What we work with</h2>
               <div className="flex flex-wrap gap-2">
                 {service.tools.map(tool => <span key={tool} className="pill">{tool}</span>)}
               </div>
             </AnimateOnView>
             <AnimateOnView delay={0.1}>
               <div className="section-label">Deliverables</div>
-              <h2 className="text-[1.2rem] font-bold tracking-tight text-white mb-5">What you receive</h2>
+              <h2 className="text-[1.2rem] font-bold tracking-tight heading-dark mb-5">What you receive</h2>
               <ul className="space-y-2.5 list-none">
                 {service.deliverables.map((item, i) => (
                   <li key={i} className="flex items-start gap-2.5 text-[0.85rem] leading-[1.65] text-text-muted">
@@ -114,8 +114,8 @@ export function ServiceDetailPage({ service }: ServiceDetailPageProps) {
       <section className="py-[70px] bg-white">
         <div className="section-container">
           <AnimateOnView className="max-w-[680px]">
-            <div className="section-label" style={{ color:'rgba(255,255,255,0.35)' }}>Is This Right for You?</div>
-            <p className="text-[1.02rem] leading-[1.75] text-white/60 mt-3 mb-8">{service.icpText}</p>
+            <div className="section-label">Is This Right for You?</div>
+            <p className="text-[1.02rem] leading-[1.75] body-dark mt-3 mb-8">{service.icpText}</p>
             <div className="flex items-center gap-3 flex-wrap">
               <Link href="/contact?type=requirement" className="btn-primary">Share Your Requirement</Link>
               <Link href="/contact?type=meeting" className="btn-ghost">Book a Discovery Call</Link>
@@ -130,7 +130,7 @@ export function ServiceDetailPage({ service }: ServiceDetailPageProps) {
           <div className="section-container">
             <AnimateOnView className="mb-8">
               <div className="section-label">Industries</div>
-              <h2 className="text-[1.2rem] font-bold tracking-tight text-white">Verticals where we apply this service</h2>
+              <h2 className="text-[1.2rem] font-bold tracking-tight heading-dark">Verticals where we apply this service</h2>
             </AnimateOnView>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {relatedIndustries.map((ind, i) => (
@@ -152,7 +152,7 @@ export function ServiceDetailPage({ service }: ServiceDetailPageProps) {
           <div className="section-container">
             <AnimateOnView className="mb-8">
               <div className="section-label">Related Services</div>
-              <h2 className="text-[1.2rem] font-bold tracking-tight text-white">Services clients often pair with this one</h2>
+              <h2 className="text-[1.2rem] font-bold tracking-tight heading-dark">Services clients often pair with this one</h2>
             </AnimateOnView>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {relatedServices.map((svc, i) => (

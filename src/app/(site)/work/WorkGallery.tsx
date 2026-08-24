@@ -22,7 +22,7 @@ export function WorkGallery() {
       <div className="section-container">
 
         {/* Filters */}
-        <div className="flex flex-col sm:flex-row gap-5 mb-10 pb-7 border-b border-border-card">
+        <div className="flex flex-col sm:flex-row gap-5 mb-10 pb-7 border-b border-[#E8E9EE]">
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-[0.7rem] font-bold tracking-[0.1em] uppercase text-text-muted mr-1">Industry:</span>
             <FilterPill label="All" active={activeIndustry === 'all'} onClick={() => setActiveIndustry('all')} />
@@ -30,7 +30,7 @@ export function WorkGallery() {
               <FilterPill key={ind.slug} label={ind.label} active={activeIndustry === ind.slug} onClick={() => setActiveIndustry(ind.slug)} />
             ))}
           </div>
-          <div className="flex flex-wrap items-center gap-2 sm:border-l sm:border-border-card sm:pl-5">
+          <div className="flex flex-wrap items-center gap-2 sm:border-l sm:border-[#E8E9EE] sm:pl-5">
             <span className="text-[0.7rem] font-bold tracking-[0.1em] uppercase text-text-muted mr-1">Service:</span>
             <FilterPill label="All" active={activeService === 'all'} onClick={() => setActiveService('all')} />
             {WORK_SERVICES.map(svc => (
@@ -41,7 +41,7 @@ export function WorkGallery() {
 
         {/* Count */}
         <div className="text-[0.78rem] text-text-muted mb-8">
-          Showing <span className="text-white font-semibold">{filtered.length}</span> of {WORK_PROJECTS.length} projects
+          Showing <span className="text-[#0D0F14] font-semibold">{filtered.length}</span> of {WORK_PROJECTS.length} projects
         </div>
 
         {/* Grid */}
@@ -77,7 +77,7 @@ export function WorkGallery() {
 function FilterPill({ label, active, onClick }: { label: string; active: boolean; onClick: () => void }) {
   return (
     <button onClick={onClick}
-            className={['pill cursor-pointer', active ? 'pill-active' : 'hover:border-accent/50 hover:text-white'].join(' ')}>
+            className={['pill cursor-pointer', active ? 'pill-active' : 'hover:border-accent/50 hover:text-[#0D0F14]'].join(' ')}>
       {label}
     </button>
   )
