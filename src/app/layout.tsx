@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     default:  'Sunkey Design Systems — End-to-End Electronics Engineering',
     template: '%s | Sunkey Design Systems',
   },
+  
   description:
     'PCB design, embedded firmware, PCBA, and electronics manufacturing for hardware teams in the USA and Europe. Prototype costing in 2 business days.',
   icons: {
